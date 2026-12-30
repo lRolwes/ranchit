@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "ranchit": {
+      "type": "http",
+      "url": "https://ranchit.ukonlabs.com/mcp"
+    }
+  }
+}

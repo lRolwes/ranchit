@@ -1,0 +1,34 @@
+{
+  "name": "ukon-ranchit",
+  "displayName": "RanchIt",
+  "version": "1.0.0",
+  "description": "Keep cattle herd records by talking: bring in your herd from a spreadsheet or photos of a calving book, record births, shots, weights, breeding and sales, work the chute by voice, see what's due, and compare cows by scores worked out from their own records.",
+  "author": {
+    "name": "Ukon Labs"
+  },
+  "keywords": [
+    "cattle",
+    "cattle records",
+    "herd management",
+    "ranch",
+    "cows",
+    "calving",
+    "calving book",
+    "beef cattle",
+    "livestock",
+    "vaccinations",
+    "withdrawal dates",
+    "preg check",
+    "breeding",
+    "pastures",
+    "weaning weights",
+    "cow-calf"
+  ],
+  "icon": "./icon.png",
+  "license": "SEE LICENSE IN LICENSE",
+  "homepage": "https://ranchit.ukonlabs.com",
+  "documentationUrl": "https://ranchit.ukonlabs.com/support",
+  "supportUrl": "https://ranchit.ukonlabs.com/support",
+  "privacyPolicyUrl": "https://ranchit.ukonlabs.com/privacy",
+  "termsOfServiceUrl": "https://ranchit.ukonlabs.com/terms"
+}
